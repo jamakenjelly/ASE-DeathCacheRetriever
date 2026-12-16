@@ -1,0 +1,100 @@
+{
+  "DeathCacheRetriever": {
+    "Enabled": true,
+    "ChatSender": "Server",
+
+    "SuicideCommand": "/die",
+    "ListBodiesCommand": "/bodies",
+    "TrackBodyCommand": "/body",
+    "RetrieveBodyCommand": "/getbody",
+    "ListTribeDinoBodiesCommand": "/dinos",
+    "RetrieveDinoCommand": "/getdino",
+    "AllKeyword": "all",
+
+    "IncludeBodyItemCaches": true,
+    "IncludeCorpses": true,
+    "IncludeEquipped": true,
+
+    "Hud": {
+      "DisplayScale": 0.8,
+      "MessageTypeId": 7352,
+      "ColorR": 1.0,
+      "ColorG": 0.85,
+      "ColorB": 0.4,
+      "ColorA": 1.0
+    },
+
+    "SafetyBlocks": {
+      "BlockWhenKnockedOut": true,
+      "BlockWhenHandCuffed": true,
+      "BlockWhenCarried": true,
+      "BlockWhenGrappled": true,
+      "BlockWhenTrapped": true,
+      "PvpCooldownSec": 300.0,
+      "RaidCooldownMultiplier": 2.0
+    },
+
+    "Suicide": {
+      "CanUse": true,
+      "PointCost": 0,
+      "CooldownSec": 5.0
+    },
+
+    "ListBodies": {
+      "CanUse": true,
+      "PointCost": 0,
+      "CooldownSec": 0.0,
+      "DisplayTimeSec": 20.0,
+      "ShowTimeLeft": true,
+      "ShowDist": true,
+      "ShowLatLon": true,
+      "ShowItemCount": true
+    },
+
+    "TrackBody": {
+      "CanUse": true,
+      "PointCost": 0,
+      "TrackTimeSec": 60.0,
+      "CooldownSec_AfterDoneTracking": 60.0,
+      "DisplayTimeSec": 6.0,
+      "RefreshSec": 2.0,
+      "ShowTimeLeft": true,
+      "ShowDist": true,
+      "ShowLatLon": true
+    },
+
+    "RetrieveBody": {
+      "CanUse": true,
+      "PointCost": 0,
+      "PointCostAll": 0,
+      "CooldownSec": 120.0,
+      "CooldownAfterRespawn": 20.0,
+      "RangeFoundations": 0.0,
+      "RemoveOnRetrieval": true
+    },
+
+    "ListTribeDinoBodies": {
+      "CanUse": true,
+      "PointCost": 0,
+      "CooldownSec": 30.0,
+      "DisplayTimeSec": 20.0,
+      "ShowTimeLeft": true,
+      "ShowDist": true,
+      "ShowLatLon": true,
+      "ShowItemCount": true
+    },
+
+    "RetrieveDinos": {
+      "CanUse": true,
+      "PointCost": 200,
+      "PointCostAll": 500,
+      "CooldownSec": 60.0,
+      "CooldownAfterRespawn": 20.0,
+      "RangeFoundations": 0.0,
+      "RemoveOnRetrieval": true
+    },
+
+    "AdminBypass": false,
+    "Debug": true
+  }
+}

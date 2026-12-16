@@ -1,0 +1,7 @@
+{
+  "FullName": "DeathCacheRetriever",
+  "Description": "A player recovers their OWN death bag or corpse: the items are moved into their inventory rather than the player teleported to the body. Ownership is read from the survivor ID ARK stamps on the cache, so no other player's body can ever be reached.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}
